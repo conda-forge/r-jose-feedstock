@@ -3,7 +3,7 @@
 
 package:
   name: r-jose
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ddb553ec88f549af4db2ca32a1b7839dd70e47c903f36e6c2e339e29f37c8d52
 
 build:
-  number: 0
+  number: 1
   noarch: generic
 
   rpaths:
